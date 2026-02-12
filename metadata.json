@@ -1,0 +1,9 @@
+{
+  "name": "KrishiSahay AI",
+  "description": "A generative AI-powered agricultural query resolution system designed to assist farmers with crop guidance, soil management, pest control, and real-time market/weather information.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera",
+    "microphone"
+  ]
+}
